@@ -5,7 +5,7 @@ anti-raid and anti-nuke protection, server configuration, economy, music,
 levelling, reminders, utilities, and other community features.
 
 This is not their newest bot but the original bot that was made by Kapo. I am leaking this as i belive they have ruined the bot and dont deserve it and should not make money off it and no one should spend money on their bot buying their open source as this one has all the essential features.
-Dm me on discord if you are in need off assistance Frxsty_255
+
 
 The repository also loads Jishaku (`jsk`) for owner-only debugging and
 administration. Jishaku can execute arbitrary Python and shell commands, so it
