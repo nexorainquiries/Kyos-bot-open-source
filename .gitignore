@@ -1,0 +1,11 @@
+/__pycache__
+/cogs/__pycache__
+/kyos_core/__pycache__
+/managers/__pycache__
+/helpers/utilities/__pycache__
+/helpers/__pycache__
+/helpers/antinuke/__pycache__
+/helpers/converters/__pycache__
+*.bat
+discord.log
+discord.log
