@@ -1,5 +1,5 @@
 # Kyos Bot
-
+# LEAKED BY FRXSTY
 Kyos is a Discord bot built with `discord.py` and MongoDB. It includes moderation,
 anti-raid and anti-nuke protection, server configuration, economy, music,
 levelling, reminders, utilities, and other community features.
