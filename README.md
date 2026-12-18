@@ -26,7 +26,7 @@ must only be available to trusted bot owners.
 ### 1. Clone or download the project
 
 ```bash
-git clone https://github.com/nexorainquiries/Kyos-bot-open-source
+git clone https://github.com/nexorainquiries/Kyos-bot-open-source](https://github.com/nexorainquiries/Kyos-discord-bot-open-source
 cd kyos.bot
 ```
 
